@@ -1,8 +1,8 @@
 class SpnegoProxy < Formula
   desc "SPNEGO/Kerberos authenticating HTTP proxy"
   homepage "https://github.com/andrewesweet/spnego-proxy"
-  url "https://github.com/andrewesweet/spnego-proxy/archive/refs/tags/v1.3.10.tar.gz"
-  sha256 "bd13e0ddcb80fb7535a2d17202da999c5389b87b1b90db96acc79b8b5d7716fb"
+  url "https://github.com/andrewesweet/spnego-proxy/archive/refs/tags/v1.3.11.tar.gz"
+  sha256 "e3e1456f3a137121d28186b7be08453e2aadaa9d4f9ae72b4f1e5e7ed586e7c4"
   license "MIT"
 
   depends_on "go" => :build
